@@ -1,1 +1,1 @@
-Welcome to the cc17 wiki!
+Bem vindo ao projeto cc17.
